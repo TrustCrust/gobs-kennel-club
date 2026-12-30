@@ -18,7 +18,7 @@ On 17 March 2025, the contract changed hands. Since then, collected fees and per
 
 As of 27 December 2026, the project vault held 629 Pups, around 19% of the collection. These are committed to supporting the GKC community, with no expectation of repayment for the project lead's contributions. The project lead currently controls the vault, with shared control planned as the community grows.
 
-GKC is the first rescue project of [Trust Crust](./Trust-Crust-Whitepaper.md). It has its own mission, vault and business model.
+GKC is the first rescue project of [Trust Crust](https://github.com/TrustCrust/trust-crust). It has its own mission, vault and business model.
 
 [Collection contract](https://apescan.io/address/0x2831E006477d5caAcDdcbdE93C96c1c916BE2711) · [Project vault](https://apescan.io/address/0x90c88da1934ead453a8898003ad1200417e1903a) · [Ownership handover](https://apescan.io/tx/0xc98eff20534d55281c649c3a22fcbd6d8a3c9ef74d7cee791f487d400b04cee7)
 
